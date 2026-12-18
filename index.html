@@ -92,5 +92,17 @@
   <body>
     <div id="root"></div>
     <script src="app.js"></script>
+    <div class="demo-links" style="position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;padding:20px;background:#17231f;color:#fafbf8;font-size:13px;font-weight:600">
+      <a href="https://echomrikk.github.io/" id="home-link">← Mrikk Marif</a>
+      <span style="color:#b4c6bc">/</span>
+      <span>Chair demo</span>
+      <span style="color:#b4c6bc">/</span>
+      <a href="https://github.com/echomrikk/chair">Source code ↗</a>
+    </div>
+    <script>
+      if (location.protocol === 'file:' && location.pathname.endsWith('/chair/index.html')) {
+        document.getElementById('home-link').href = '../index.html';
+      }
+    </script>
   </body>
 </html>

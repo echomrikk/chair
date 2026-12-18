@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chair — Telegram booking</title>
+    <meta
+      name="description"
+      content="Interactive barbershop booking demo and Python Telegram bot."
+    />
+    <meta property="og:title" content="Chair — Telegram booking" />
+    <meta
+      property="og:description"
+      content="Interactive barbershop booking demo and Python Telegram bot."
+    />
+    <meta property="og:image" content="https://echomrikk.github.io/chair/preview.jpg" />
+    <meta property="og:url" content="https://echomrikk.github.io/chair/" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://echomrikk.github.io/chair/" />
+    <style>
+      @font-face {
+        font-family: Main;
+        src: url(type.woff2);
+        font-weight: 100 1000;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          15px Main,
+          Arial,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      button,
+      input,
+      textarea,
+      select {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      a,
+      select {
+        cursor: pointer;
+      }
+      button {
+        border: none;
+        background: none;
+        padding: 0;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      button,
+      a {
+        transition:
+          opacity 0.2s,
+          transform 0.2s;
+      }
+      button:hover,
+      a:hover {
+        opacity: 0.79;
+      }
+      button:active {
+        transform: scale(0.97);
+      }
+      svg {
+        vertical-align: middle;
+        flex-shrink: 0;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
